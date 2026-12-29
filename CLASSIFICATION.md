@@ -59,7 +59,7 @@ F3B5A9817
 Set
 
 ```math
-S=\begin{pmatrix} B&K&B&-K\ K^{\mathsf T}&B&-K^{\mathsf T}&B\ B&-K&B&K\ -K^{\mathsf T}&B&K^{\mathsf T}&B\end{pmatrix}.
+S=\begin{pmatrix} B&K&B&-K\\ K^{\mathsf T}&B&-K^{\mathsf T}&B\\ B&-K&B&K\\ -K^{\mathsf T}&B&K^{\mathsf T}&B\end{pmatrix}.
 ```
 
 The Latin-square incidence identities give $Q^2=6Q+6J$, $QJ=JQ=18J$, where $Q=C^{\mathsf T}C$. Thus $B^2=36I$; exact multiplication of the encoded matrix verifies $KK^{\mathsf T}=36I$. Block multiplication gives $S^2=144I$, with diagonal one. The same matrix is recovered from the public Hadamard witness H144, by $S=(72I-X^{\mathsf T}X)/6$ where X comprises its first 66 rows.

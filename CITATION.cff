@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this dated research record and its fixed revision."
+title: "Strongly Regular Graphs: A Complete Classification in a Fixed 144-Vertex Switching Class"
+type: dataset
+authors:
+  - family-names: Ge
+    given-names: Xi
+    orcid: "https://orcid.org/0009-0009-3316-5622"
+  - family-names: Tian
+    given-names: Zihong
+date-released: 2026-12-29
+version: "1.0.0"
+repository-code: "https://github.com/GeXi-hub/strongly-regular-graph-results"
+url: "https://gexi-hub.github.io/strongly-regular-graph-results/"
+license: CC-BY-4.0

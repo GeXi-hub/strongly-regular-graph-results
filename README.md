@@ -4,6 +4,7 @@
 
 A reproducible research catalogue of 77 pairwise nonisomorphic Hadamard-diagonalizable strongly regular graphs and the complete regular-graph classification of one specified Seidel switching class.
 
+- **[Zenodo fixed archive v1.0.0](https://doi.org/10.5281/zenodo.25742219)** · [All versions](https://doi.org/10.5281/zenodo.25742218)
 - **[Browse the interactive graph catalogue](https://gexi-hub.github.io/strongly-regular-graph-results/)**
 - **[Classification theorem and proof](CLASSIFICATION.md)** (29 December 2026)
 - [77 graph6 representatives](graphs77.g6), [catalogue index](catalogue.csv), [verification package](SRG144_core_verification.zip)
@@ -20,4 +21,4 @@ The 77 representatives are an explicitly selected Hadamard-diagonalizable subset
 
 ## Reproduce
 
-Download and unpack the verification archive. With Python 3, NumPy and g++ (C++17), execute `bash run.sh`. The fixed inputs, exact proof and dated replay log are included. Code is made available under MIT; original research prose and data under CC BY 4.0. For the latest author-approved archive use the fixed repository revision; no DOI is claimed for the new classification until a new archival record is made.
+Download and unpack the verification archive. With Python 3, NumPy and g++ (C++17), execute `bash run.sh`. The fixed inputs, exact proof and dated replay log are included. Code is made available under MIT; original research prose and data under CC BY 4.0. Cite the fixed version DOI above. This initial archive contains the core classification proof and 77 representatives, not the complete 436,572-graph data list.

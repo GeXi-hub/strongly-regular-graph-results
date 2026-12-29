@@ -10,6 +10,7 @@ authors:
     given-names: Zihong
 date-released: 2026-12-29
 version: "1.0.0"
+doi: "10.5281/zenodo.25742219"
 repository-code: "https://github.com/GeXi-hub/strongly-regular-graph-results"
 url: "https://gexi-hub.github.io/strongly-regular-graph-results/"
 license: CC-BY-4.0
